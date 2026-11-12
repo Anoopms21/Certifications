@@ -17,9 +17,9 @@ These certifications strengthened my skills in:
 
 ## 1. Mechanical Design and Product Development 
 
-<a href="CSWA.png">
-  <img src="CSWA.png"
-       alt="SOLIDWORKS CSWA Certificate"
+<a href="Mechanical Design and Product Development.png">
+  <img src="Mechanical Design and Product Development.png"
+       alt="Mechanical Design and Product Development Certificate"
        width="500">
 </a>
 
